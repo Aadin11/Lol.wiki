@@ -1,1 +1,1 @@
-[youtube](https://www.youtube.com/)
+[yotube](https://www.youtube.com/)
